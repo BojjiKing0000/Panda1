@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Click the Panda!</title>
+    <meta property="og:title" content="A special gift for you">
+    <meta property="og:description" content="Tap the panda to open your surprise">
+    <meta property="og:image" content="https://cdn-icons-png.flaticon.com/512/2353/2353678.png">
+    <meta property="og:type" content="website">
+
+    <style>
+        body { 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+            height: 100vh; 
+            background-color: #fff0f5; 
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            overflow: hidden;
+        }
+        .bouquet { 
+            font-size: 60px; 
+            text-align: center;
+            line-height: 1.2;
+        }
+        
+        #letter {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.3);
+            text-align: center;
+            border: 3px solid #ff4d6d;
+            z-index: 10;
+        }
+        h1 { color: #ff4d6d; font-size: 50px; margin: 0; }
+    </style>
+</head>
+<body>
+
+    <div class="bouquet">
+        🌹🌹🌹🌹<br>
+        🌹🌹🌹🌹<br>
+        🌹🌹🌹🌹
+        <p style="font-size: 18px; color: #555;">12 Roses for You</p>
+    </div>
+
+    <div id="letter">
+        <h1>HI!</h1>
+    </div>
+
+    <script>
+        // 3-second delay logic
+        setTimeout(() => {
+            document.getElementById('letter').style.display = 'block';
+        }, 3000);
+    </script>
+
+</body>
+</html>
